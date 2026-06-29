@@ -1,0 +1,57 @@
+name: Sync from Gitee (mirror)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"  # 每30分钟同步一次（可改）
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout GitHub repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # 必须拉全历史，方便对齐
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+      - name: Add Gitee remote
+        run: |
+          # 你的 Gitee 仓库（公开仓库一般无需 token）
+          git remote add gitee https://gitee.com/youyacao/www.youyacao.com.git
+          git remote -v
+      - name: Fetch Gitee and detect branch
+        run: |
+          git fetch gitee --prune
+          # 尝试识别 Gitee 默认分支：优先 main，其次 master
+          if git show-ref --verify --quiet refs/remotes/gitee/main; then
+            echo "GITEE_BRANCH=main" >> $GITHUB_ENV
+          elif git show-ref --verify --quiet refs/remotes/gitee/master; then
+            echo "GITEE_BRANCH=master" >> $GITHUB_ENV
+          else
+            echo "❌ Cannot find gitee/main or gitee/master"
+            echo "Available remote branches:"
+            git branch -r
+            exit 1
+          fi
+      - name: Mirror Gitee -> GitHub (hard reset)
+        run: |
+          echo "Using Gitee branch: $GITEE_BRANCH"
+          # 确保本地存在同名分支并切过去
+          git checkout -B "$GITEE_BRANCH" "gitee/$GITEE_BRANCH"
+          # 强制对齐（镜像）
+          git reset --hard "gitee/$GITEE_BRANCH"
+          # 推送到 GitHub（以 Gitee 为准）
+          git push origin "$GITEE_BRANCH" --force
+      - name: Sync tags (optional)
+        run: |
+          # 同步 Gitee tags 到 GitHub（可保留）
+          git fetch gitee --tags
+          git push origin --tags --force
