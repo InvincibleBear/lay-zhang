@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张艺兴 LAY — 人物介绍 | 百度百科 影视作品 音乐专辑</title>
+<meta name="description" content="张艺兴（LAY），中国内地流行乐男歌手、影视演员、音乐制作人、中国国家话剧院演员，EXO/EXO-M成员。代表作《孤注一掷》《老九门》《SHEEP》《莲》等。">
+<meta name="keywords" content="张艺兴,LAY,张艺兴介绍,张艺兴百度百科,张艺兴作品,EXO,孤注一掷,老九门,扫黑风暴,一出好戏,SHEEP,莲">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="张艺兴 LAY — 人物介绍">
+<meta property="og:description" content="中国内地流行乐男歌手、影视演员、音乐制作人，EXO/EXO-M成员。最新专辑《斗战胜佛》先行曲上线中。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 40%, #16213e 100%);
+    color: #e0e0e0;
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px 60px;
+    background: radial-gradient(ellipse at center, #c9a84c22 0%, transparent 70%),
+                linear-gradient(180deg, #0d0d0d 0%, #1a1a2e 100%);
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, #c9a84c15 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero h1 {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    background: linear-gradient(135deg, #f5d78c 0%, #c9a84c 50%, #a68b3c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 8px;
+    position: relative;
+  }
+  .hero .en-name {
+    font-size: 22px;
+    letter-spacing: 12px;
+    color: #c9a84c88;
+    text-transform: uppercase;
+    position: relative;
+  }
+  .hero .subtitle {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #999;
+    position: relative;
+  }
+  .hero .tags {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: relative;
+  }
+  .hero .tag {
+    background: #c9a84c18;
+    border: 1px solid #c9a84c44;
+    color: #d4b85c;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+
+  /* ── Hero Photos Strip ── */
+  .hero-photos {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .hero-photos img {
+    width: 140px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #c9a84c33;
+    transition: all 0.4s ease;
+    filter: brightness(0.85);
+  }
+  .hero-photos img:hover {
+    transform: translateY(-8px) scale(1.05);
+    border-color: #c9a84c;
+    filter: brightness(1.05);
+    box-shadow: 0 12px 40px #c9a84c22;
+  }
+
+  /* ── Container ── */
+  .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── Section ── */
+  section { padding: 50px 0; }
+  section + section { border-top: 1px solid #ffffff0a; }
+  .section-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #d4b85c;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, #c9a84c44, transparent);
+  }
+
+  /* ── Profile Card ── */
+  .profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .profile-item {
+    background: #ffffff06;
+    border: 1px solid #ffffff0a;
+    border-radius: 12px;
+    padding: 16px 20px;
+    transition: all 0.3s;
+  }
+  .profile-item:hover {
+    background: #ffffff0c;
+    border-color: #c9a84c33;
+    transform: translateY(-2px);
+  }
+  .profile-item .label { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 2px; }
+  .profile-item .value { font-size: 15px; color: #ddd; margin-top: 6px; font-weight: 500; }
+
+  /* ── Timeline ── */
+  .timeline { position: relative; padding-left: 32px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, #c9a84c66, #c9a84c11, transparent);
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 24px;
+    padding-left: 20px;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -28px; top: 8px;
+    width: 10px; height: 10px;
+    background: #c9a84c;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #c9a84c55;
+  }
+  .timeline-item .year {
+    font-size: 13px;
+    color: #c9a84c;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .timeline-item .desc {
+    font-size: 14px;
+    color: #bbb;
+    margin-top: 4px;
+  }
+
+  /* ── Photo Gallery ── */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  .gallery-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease, filter 0.4s ease;
+    filter: brightness(0.8);
+  }
+  .gallery-item:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.05);
+  }
+  .gallery-item:hover {
+    border-color: #c9a84c;
+    box-shadow: 0 8px 32px #c9a84c22;
+  }
+  .gallery-item .caption {
+    position: absolute;
+    bottom: 0;
+    left: 0; right: 0;
+    padding: 12px 16px;
+    background: linear-gradient(transparent, #000000cc);
+    font-size: 13px;
+    color: #ddd;
+    transition: all 0.3s;
+  }
+  .gallery-subtitle {
+    font-size: 18px;
+    color: #ccc;
+    margin: 32px 0 16px;
+    padding-left: 12px;
+    border-left: 3px solid #c9a84c;
+  }
+
+  /* ── Side Image ── */
+  .side-image-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .side-image-row .content { flex: 1; min-width: 280px; }
+  .side-image-row .image {
+    width: 260px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #ffffff0a;
+    transition: all 0.3s;
+  }
+  .side-image-row .image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s;
+  }
+  .side-image-row .image:hover img { transform: scale(1.05); }
+  .side-image-row .image:hover { border-color: #c9a84c44; }
+
+  /* ── Works Grid ── */
+  .works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .work-card {
+    background: #ffffff06;
+    border: 1px solid #ffffff0a;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s;
+  }
+  .work-card:hover {
+    background: #ffffff0c;
+    border-color: #c9a84c33;
+    transform: translateY(-2px);
+  }
+  .work-card .work-title { font-size: 17px; font-weight: 700; color: #f0f0f0; }
+  .work-card .work-year { font-size: 12px; color: #c9a84c; margin-bottom: 6px; }
+  .work-card .work-role { font-size: 13px; color: #999; margin-top: 4px; }
+  .work-card .work-note { font-size: 12px; color: #c9a84caa; margin-top: 6px; }
+
+  /* ── Awards ── */
+  .award-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .award-list li {
+    background: #ffffff06;
+    border: 1px solid #ffffff0a;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+    border-left: 3px solid #c9a84c55;
+    transition: all 0.3s;
+  }
+  .award-list li:hover {
+    background: #ffffff0c;
+    border-left-color: #c9a84c;
+  }
+
+  /* ── Stats ── */
+  .stats-row { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+  .stat { text-align: center; }
+  .stat .number { font-size: 36px; font-weight: 900; color: #d4b85c; }
+  .stat .label { font-size: 13px; color: #888; margin-top: 4px; }
+
+  /* ── Lightbox ── */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000000ee;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .lightbox.active { display: flex; }
+  .lightbox img {
+    max-width: 90vw;
+    max-height: 90vh;
+    border-radius: 8px;
+    box-shadow: 0 0 60px #00000088;
+  }
+  .lightbox .close {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+  }
+  .lightbox .close:hover { opacity: 1; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #555;
+    font-size: 13px;
+    border-top: 1px solid #ffffff08;
+  }
+  footer a { color: #c9a84c99; text-decoration: none; }
+  footer a:hover { color: #d4b85c; }
+
+  /* ── Divider Image Strip ── */
+  .img-strip {
+    display: flex;
+    gap: 10px;
+    margin: 32px 0;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+  }
+  .img-strip::-webkit-scrollbar { height: 4px; }
+  .img-strip::-webkit-scrollbar-thumb { background: #c9a84c44; border-radius: 4px; }
+  .img-strip img {
+    height: 200px;
+    border-radius: 10px;
+    scroll-snap-align: start;
+    transition: all 0.3s;
+    filter: brightness(0.8);
+    cursor: pointer;
+  }
+  .img-strip img:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 4px 20px #c9a84c33;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 36px; letter-spacing: 4px; }
+    .hero .en-name { font-size: 16px; letter-spacing: 6px; }
+    .stats-row { gap: 20px; }
+    .stat .number { font-size: 26px; }
+    .hero-photos img { width: 100px; height: 130px; }
+    .gallery-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .side-image-row .image { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ Hero ═══════════ -->
+<header class="hero">
+  <h1>张 艺 兴</h1>
+  <div class="en-name">L A Y &nbsp; Z H A N G</div>
+  <p class="subtitle">中国内地流行乐男歌手 · 影视演员 · 音乐制作人 · 中国国家话剧院演员</p>
+  <div class="tags">
+    <span class="tag">EXO / EXO-M</span>
+    <span class="tag">主领舞 · 副主唱</span>
+    <span class="tag">染色体娱乐集团</span>
+    <span class="tag">全民PD</span>
+    <span class="tag">M-POP 创始人</span>
+  </div>
+  <!-- 顶部精选照片 -->
+  <div class="hero-photos">
+    <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722858177.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731847943.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722635482.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731675485.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722429319.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ═══════════ 基本资料 ═══════════ -->
+  <section>
+    <h2 class="section-title">📋 基本资料</h2>
+    <div class="side-image-row">
+      <div class="image">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731218651.jpg" alt="张艺兴 写真" loading="lazy" onclick="openLightbox(this.src)">
+      </div>
+      <div class="content">
+        <div class="profile-grid">
+          <div class="profile-item"><div class="label">本名</div><div class="value">张艺兴</div></div>
+          <div class="profile-item"><div class="label">曾用名</div><div class="value">张加帅</div></div>
+          <div class="profile-item"><div class="label">外文名</div><div class="value">LAY</div></div>
+          <div class="profile-item"><div class="label">国籍</div><div class="value">中国</div></div>
+          <div class="profile-item"><div class="label">民族</div><div class="value">汉族</div></div>
+          <div class="profile-item"><div class="label">出生日期</div><div class="value">1991年10月7日</div></div>
+          <div class="profile-item"><div class="label">出生地</div><div class="value">湖南省长沙市</div></div>
+          <div class="profile-item"><div class="label">星座</div><div class="value">天秤座</div></div>
+          <div class="profile-item"><div class="label">身高</div><div class="value">176cm</div></div>
+          <div class="profile-item"><div class="label">血型</div><div class="value">A型</div></div>
+          <div class="profile-item"><div class="label">毕业院校</div><div class="value">湖南师范大学附属中学</div></div>
+          <div class="profile-item"><div class="label">经纪公司</div><div class="value">张艺兴工作室</div></div>
+          <div class="profile-item"><div class="label">粉丝名称</div><div class="value">兴迷 / Xback / 贝壳</div></div>
+          <div class="profile-item"><div class="label">微博</div><div class="value">努力努力再努力</div></div>
+        </div>
+        <div class="stats-row" style="margin-top: 28px;">
+          <div class="stat"><div class="number">5,095.8万</div><div class="label">微博粉丝</div></div>
+          <div class="stat"><div class="number">2021</div><div class="label">福布斯中国名人榜 NO.6</div></div>
+          <div class="stat"><div class="number">18岁</div><div class="label">成为SM练习生</div></div>
+          <div class="stat"><div class="number">10+</div><div class="label">张个人专辑/EP</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 写真集锦 ═══════════ -->
+  <section>
+    <h2 class="section-title">📸 写真集锦</h2>
+
+    <!-- 暖冬文艺写真 -->
+    <h3 class="gallery-subtitle">暖冬文艺写真 — 白衣黑裤，慵懒雅致</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731151714.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">暖冬写真 ①</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731210505.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">暖冬写真 ②</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731546162.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">暖冬写真 ③</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731766971.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">暖冬写真 ④</div>
+      </div>
+    </div>
+    <!-- 暖冬横图滚动条 -->
+    <div class="img-strip">
+      <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731932445.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091732787368.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091552420494.jpg" alt="张艺兴 暖冬写真" loading="lazy" onclick="openLightbox(this.src)">
+    </div>
+
+    <!-- 泳池大片 -->
+    <h3 class="gallery-subtitle">泳池时尚大片 — 湿发眼神杀，性感撩人</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722112385.jpg" alt="张艺兴 泳池大片" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">泳池大片 ①</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722423895.jpg" alt="张艺兴 泳池大片" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">泳池大片 ②</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2021/0105/20210105051722726379.jpg" alt="张艺兴 泳池大片" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">泳池大片 ③</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image14.m1905.cn/uploadfile/2021/0105/20210105051726486191.jpg" alt="张艺兴 泳池大片" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">泳池大片 ④</div>
+      </div>
+    </div>
+
+    <!-- 眼镜杀文艺写真 -->
+    <h3 class="gallery-subtitle">圆框眼镜文艺风 — 蓝色衬衫，破洞牛仔</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102915194256_watermark.jpg" alt="张艺兴 眼镜杀" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">眼镜杀 ①</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102915770846_watermark.jpg" alt="张艺兴 眼镜杀" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">眼镜杀 ②</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916357609_watermark.jpg" alt="张艺兴 眼镜杀" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">眼镜杀 ③</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image14.m1905.cn/uploadfile/2017/0527/20170527103013234450.jpg" alt="张艺兴 眼镜杀" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">眼镜杀 ④</div>
+      </div>
+    </div>
+
+    <!-- 时尚杂志风 -->
+    <h3 class="gallery-subtitle">时尚杂志风 — 青春洋溢</h3>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912020852157127_watermark.jpg" alt="张艺兴 杂志写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">杂志写真 ①</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912020852673860_watermark.jpg" alt="张艺兴 杂志写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">杂志写真 ②</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912020853149773_watermark.jpg" alt="张艺兴 杂志写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">杂志写真 ③</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912022451117112.jpg" alt="张艺兴 杂志写真" loading="lazy" onclick="openLightbox(this.src)">
+        <div class="caption">杂志写真 ④</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 演艺经历 ═══════════ -->
+  <section>
+    <h2 class="section-title">🎬 演艺经历</h2>
+    <div class="side-image-row">
+      <div class="content">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="year">1997</div>
+            <div class="desc">6岁时参演电视剧《咱老百姓》，初登荧屏。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2005</div>
+            <div class="desc">14岁参加湖南经视《明星学院》比赛，获得总决赛季军。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2008</div>
+            <div class="desc">通过SM娱乐全球选秀，成为旗下练习生，赴韩接受系统训练。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2012</div>
+            <div class="desc">4月8日以 EXO / EXO-M 成员身份正式出道，担任主领舞、副主唱。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2015</div>
+            <div class="desc">在中国成立个人工作室；加盟综艺《极限挑战》，"国民小绵羊"形象深入人心。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2016</div>
+            <div class="desc">主演《老九门》中"二月红"一角成为经典；发行首张个人创作专辑《LOSE CONTROL》。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2017</div>
+            <div class="desc">首登央视春晚舞台，此后连续多年登上春晚。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2018</div>
+            <div class="desc">担任《偶像练习生》全民制作人代表（全民PD）；凭《一出好戏》获第25届华鼎奖最佳男配角。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2019</div>
+            <div class="desc">开启首次个人巡回演唱会"大航海"系列。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2020</div>
+            <div class="desc">发行专辑《莲》；受邀成为中国街舞运动推广大使；成立染色体娱乐集团。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2021</div>
+            <div class="desc">主演《扫黑风暴》成为年度爆款；被委任为湖南税务纳税服务宣传大使；入职中国国家话剧院。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2022</div>
+            <div class="desc">与SM娱乐合约到期，以独立艺人身份继续活动。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2023</div>
+            <div class="desc">主演电影《孤注一掷》上映，票房口碑双丰收，提名百花奖最佳男主角。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2024</div>
+            <div class="desc">发行全新专辑《STEP》；获微博音乐盛典年度荣耀音乐人等奖项。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2025</div>
+            <div class="desc">主演电影《不说话的爱》上映；凭此片获东京国际电影节·中国电影周金鹤奖<strong>最佳男主角</strong>。</div>
+          </div>
+          <div class="timeline-item">
+            <div class="year">2026</div>
+            <div class="desc">全新专辑《斗战胜佛》先行曲《Call My Name》上线；担任联合国活动主持人；参与中巴建交75周年纪念歌曲。</div>
+          </div>
+        </div>
+      </div>
+      <div class="image">
+        <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091731675485.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 音乐作品 ═══════════ -->
+  <section>
+    <h2 class="section-title">🎵 音乐作品</h2>
+    <div class="works-grid">
+      <div class="work-card">
+        <div class="work-year">2016</div>
+        <div class="work-title">LOSE CONTROL</div>
+        <div class="work-role">首张个人创作专辑</div>
+        <div class="work-note">实体销量破27万，数字专辑破100万</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2017</div>
+        <div class="work-title">SHEEP</div>
+        <div class="work-role">第二张个人专辑</div>
+        <div class="work-note">iTunes全球专辑榜第9名</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2018</div>
+        <div class="work-title">梦不落雨林 / NAMANANA</div>
+        <div class="work-role">第三张个人专辑</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2019</div>
+        <div class="work-title">HONEY</div>
+        <div class="work-role">EP 专辑</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2020</div>
+        <div class="work-title">莲</div>
+        <div class="work-role">第四张个人专辑</div>
+        <div class="work-note">预售销量破150万张</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2021</div>
+        <div class="work-title">东 / 西 / PRODUCER</div>
+        <div class="work-role">迷你专辑 & 专辑</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2023</div>
+        <div class="work-title">THE DIRECTION</div>
+        <div class="work-role">EP 专辑</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2024</div>
+        <div class="work-title">STEP</div>
+        <div class="work-role">全新专辑</div>
+      </div>
+      <div class="work-card" style="border-color: #c9a84c44;">
+        <div class="work-year">2026</div>
+        <div class="work-title">斗战胜佛（即将发行）</div>
+        <div class="work-role">全新专辑</div>
+        <div class="work-note">先行曲《Call My Name》已上线</div>
+      </div>
+    </div>
+
+    <p style="margin-top: 20px; font-size: 14px; color: #999;">
+      <strong style="color:#d4b85c;">代表单曲：</strong>
+      《一个人》《独角戏》《What U Need》《I NEED U》《会好的》《莲》《玉》《飞天》《面纱》《酒》《湘江水》《陪着你》《悟》《星火》《开天》《Run Back to You》《Psychic》《A Legend》等
+    </p>
+    <!-- 专辑配图 -->
+    <div class="img-strip" style="margin-top: 28px;">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102915415731_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916169680_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916668585_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916921696_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916953491_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    </div>
+  </section>
+
+  <!-- ═══════════ 影视作品 ═══════════ -->
+  <section>
+    <h2 class="section-title">🎬 影视作品</h2>
+
+    <h3 style="color:#ccc; font-size:18px; margin-bottom:16px;">电影</h3>
+    <div class="works-grid">
+      <div class="work-card">
+        <div class="work-year">2015</div>
+        <div class="work-title">从天儿降</div>
+        <div class="work-role">角色：乐意</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2015</div>
+        <div class="work-title">前任2：备胎反击战</div>
+        <div class="work-role">角色：李相赫</div>
+        <div class="work-note">获第4届中英电影节最佳男配角</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2017</div>
+        <div class="work-title">功夫瑜伽</div>
+        <div class="work-role">角色：朱小光</div>
+        <div class="work-note">春节档票房冠军（17.53亿）</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2017</div>
+        <div class="work-title">建军大业</div>
+        <div class="work-role">角色：卢德铭</div>
+        <div class="work-note">提名澳门国际电影节最佳男配角</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2018</div>
+        <div class="work-title">一出好戏</div>
+        <div class="work-role">角色：小兴</div>
+        <div class="work-note">获第25届华鼎奖最佳男配角</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2023</div>
+        <div class="work-title">孤注一掷</div>
+        <div class="work-role">角色：潘生</div>
+        <div class="work-note">提名百花奖最佳男主角</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2024</div>
+        <div class="work-title">传说</div>
+        <div class="work-role">角色：青年将军华峻</div>
+      </div>
+      <div class="work-card" style="border-color: #c9a84c44;">
+        <div class="work-year">2025</div>
+        <div class="work-title">不说话的爱</div>
+        <div class="work-role">角色：小马</div>
+        <div class="work-note">🏆 金鹤奖最佳男主角</div>
+      </div>
+    </div>
+
+    <h3 style="color:#ccc; font-size:18px; margin: 28px 0 16px;">电视剧</h3>
+    <div class="works-grid">
+      <div class="work-card">
+        <div class="work-year">2016</div>
+        <div class="work-title">老九门</div>
+        <div class="work-role">角色：二月红</div>
+        <div class="work-note">经典角色，圈粉无数</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2016</div>
+        <div class="work-title">好先生</div>
+        <div class="work-role">角色：小蔡</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2019</div>
+        <div class="work-title">黄金瞳</div>
+        <div class="work-role">角色：庄睿</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2019</div>
+        <div class="work-title">大明风华</div>
+        <div class="work-role">角色：朱祁镇</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2021</div>
+        <div class="work-title">扫黑风暴</div>
+        <div class="work-role">角色：林浩</div>
+        <div class="work-note">年度爆款剧集</div>
+      </div>
+      <div class="work-card">
+        <div class="work-year">2022</div>
+        <div class="work-title">相逢时节</div>
+        <div class="work-role">角色：宁恕</div>
+      </div>
+    </div>
+
+    <!-- 影视作品配图 -->
+    <div class="img-strip" style="margin-top: 28px;">
+      <img src="https://image11.m1905.cn/uploadfile/2017/1226/20171226091847430680.jpg" alt="张艺兴 影视" loading="lazy" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912020852658687_watermark.jpg" alt="张艺兴 杂志" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0912/20170912020852683242_watermark.jpg" alt="张艺兴 杂志" loading="lazy" onclick="openLightbox(this.src)">
+      <img src="https://image11.m1905.cn/uploadfile/2017/0527/20170527102916772314_watermark.jpg" alt="张艺兴" loading="lazy" onclick="openLightbox(this.src)">
+    </div>
+  </section>
+
+  <!-- ═══════════ 主要成就 ═══════════ -->
+  <section>
+    <h2 class="section-title">🏆 主要成就</h2>
+
+    <h3 style="color:#ccc; font-size:17px; margin-bottom:14px;">影视奖项</h3>
+    <ul class="award-list">
+      <li>🏅 第38届东京国际电影节·中国电影周 <strong>金鹤奖最佳男主角</strong>（2025，《不说话的爱》）</li>
+      <li>🏅 第25届华鼎奖中国电影 <strong>最佳男配角</strong>（2018，《一出好戏》）</li>
+      <li>🏅 第4届中英电影节 <strong>最佳男配角</strong>（2016，《前任2》）</li>
+      <li>🏅 浙江电影"凤凰奖"<strong>优秀男主角</strong>（2025）</li>
+      <li>🏅 提名第37届大众电影百花奖最佳男主角</li>
+      <li>🏅 提名第30届中国电视金鹰奖观众喜爱的男演员</li>
+    </ul>
+
+    <h3 style="color:#ccc; font-size:17px; margin: 24px 0 14px;">音乐奖项（部分）</h3>
+    <ul class="award-list">
+      <li>🏅 东方风云榜 <strong>最佳男歌手、最佳制作人、最佳专辑</strong>（多届）</li>
+      <li>🏅 音悦V榜年度盛典 年度专辑、内地最佳男歌手</li>
+      <li>🏅 TMEA腾讯音乐娱乐盛典 最受欢迎内地男歌手</li>
+      <li>🏅 WMA微博音乐盛典 <strong>年度荣耀音乐人</strong>（2024）</li>
+      <li>🏅 年度音乐行业报告 年度跨界艺人、年度最佳专辑制作人（2024）</li>
+      <li>🏅 第16届音乐风云榜 年度最受欢迎新人奖</li>
+    </ul>
+
+    <h3 style="color:#ccc; font-size:17px; margin: 24px 0 14px;">综合荣誉</h3>
+    <ul class="award-list">
+      <li>⭐ 2021福布斯中国名人榜 <strong>第6名</strong></li>
+      <li>⭐ 2020福布斯中国名人榜 <strong>第5名</strong></li>
+      <li>⭐ 全国向上向善好青年（崇义友善好青年）</li>
+      <li>⭐ 五四优秀青年 / "五月的鲜花"优秀青年演员</li>
+      <li>⭐ 中国国家话剧院演员（2023年入职）</li>
+      <li>⭐ 湖南税务纳税服务宣传大使</li>
+      <li>⭐ 中国街舞运动推广大使</li>
+      <li>⭐ 首位登上海外 iTunes 专辑榜前十的华语歌手</li>
+      <li>⭐ 首位登上芝加哥 Lollapalooza 音乐节的华人歌手</li>
+    </ul>
+  </section>
+
+</div>
+
+<!-- ═══════════ Lightbox ═══════════ -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="close">&times;</span>
+  <img src="" alt="张艺兴 大图" id="lightbox-img">
+</div>
+
+<!-- ═══════════ Footer ═══════════ -->
+<footer>
+  <p>图片来源：
+    <a href="https://www.1905.com/mdb/star/3043701/" target="_blank">1905电影网</a> ·
+    <a href="https://www.1905.com/newgallery/hdpic/1242604.shtml" target="_blank">暖冬写真</a> ·
+    <a href="https://www.1905.com/newgallery/hdpic/1498313.shtml" target="_blank">泳池大片</a> ·
+    <a href="https://www.1905.com/newgallery/hdpic/1187338.shtml" target="_blank">眼镜杀写真</a>
+  </p>
+  <p style="margin-top: 4px;">信息来源：
+    <a href="https://baike.baidu.com/item/%E5%BC%A0%E8%89%BA%E5%85%B4/3435810" target="_blank">百度百科</a> ·
+    <a href="https://weibo.com/u/6640346098" target="_blank">张艺兴工作室微博</a> ·
+    <a href="https://www.maoyan.com/films/celebrity/380172" target="_blank">猫眼电影</a>
+  </p>
+  <p style="margin-top: 8px;">© 2026 张艺兴人物介绍 · 仅供学习交流</p>
+</footer>
+
+<script>
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('active');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('active');
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body>
+</html>
