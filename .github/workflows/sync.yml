@@ -25,7 +25,7 @@ jobs:
       - name: Add Gitee remote
         run: |
           # 你的 Gitee 仓库（公开仓库一般无需 token）
-          git remote add gitee https://gitee.com/youyacao/www.youyacao.com.git
+          git remote add gitee https://gitee.com/invinciblebear/lay-zhang.git
           git remote -v
       - name: Fetch Gitee and detect branch
         run: |
